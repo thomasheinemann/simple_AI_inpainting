@@ -1,8 +1,5 @@
 # virtual environment
-.venv
-
-# password
-user_key.txt
+#.venv
 
 # pycache
 __pycache__
